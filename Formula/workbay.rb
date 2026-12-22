@@ -1,25 +1,25 @@
 class Workbay < Formula
   desc "Scaffold and manage multi-repo workspaces for you and your coding agents"
   homepage "https://github.com/mujudev/workbay#readme"
-  version "0.2.2"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mujudev/workbay/releases/download/v0.2.2/workbay-aarch64-apple-darwin.tar.xz"
-      sha256 "125a31f7edf3935346a8b815c261f43e7ad35c03a760d34be0314f6d6c585491"
+      url "https://github.com/mujudev/workbay/releases/download/v0.3.0/workbay-aarch64-apple-darwin.tar.xz"
+      sha256 "fa6b6f0986801b5ad91bd260e8214c887c00d91decd048b96783f97631a0561c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mujudev/workbay/releases/download/v0.2.2/workbay-x86_64-apple-darwin.tar.xz"
-      sha256 "f9427ce7ff717990164c244f59ac9a52f62e9ea4ba6680c7915c716a4c89e67f"
+      url "https://github.com/mujudev/workbay/releases/download/v0.3.0/workbay-x86_64-apple-darwin.tar.xz"
+      sha256 "032fbb131009c2b58f14287fb99dc826659b9cd416a59be23cf9644acd4217dc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mujudev/workbay/releases/download/v0.2.2/workbay-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7267dafd8ba438132a204236c34299532d9f5d7fef8bb92bc391545e4d826d67"
+      url "https://github.com/mujudev/workbay/releases/download/v0.3.0/workbay-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5943ab7a2b19dbd1fcf0178ace8bda92ee616e98ef37909496dbdb9b2e6b2482"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mujudev/workbay/releases/download/v0.2.2/workbay-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3f9148ee609686d24109953600b9e9d0f85a23a5cf9ef5c38252652964699dcd"
+      url "https://github.com/mujudev/workbay/releases/download/v0.3.0/workbay-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "514676d1807794ce9456706267e42166cc3b3a349d3c1fc080e56f48d125a776"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
